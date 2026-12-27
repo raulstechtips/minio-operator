@@ -19,6 +19,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- [DEVSECOPS-31](https://raulstechtips.atlassian.net/browse/DEVSECOPS-31)
+  - Check the image name in the chart tests, but not its exact version. A version update no longer fails the tests.
+
 ## [0.1.0] - 2026-11-08
 
 [Unreleased]: https://github.com/raulstechtips/minio-operator/compare/0.1.0...HEAD

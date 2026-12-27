@@ -18,9 +18,9 @@ tests:
       - equal:
           path: spec.replicas
           value: 1
-      - equal:
+      - matchRegex:
           path: spec.template.spec.containers[0].image
-          value: harbor.prod.raulstechtips.dev/raulstechtips/operator:v7.1.0
+          pattern: ^harbor\.prod\.raulstechtips\.dev/raulstechtips/operator:v\d+\.\d+\.\d+$
       - equal:
           path: spec.template.spec.containers[0].args
           value: [controller]
