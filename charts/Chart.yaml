@@ -7,6 +7,6 @@ version: 0.2.0-main-2a77bc4-9
 appVersion: v7.0.1
 dependencies:
   - name: operator
-    version: 7.0.1
+    version: 7.1.1
     # Public and Harbor 7.0.1 archives have the same SHA-256.
     repository: https://operator.min.io
